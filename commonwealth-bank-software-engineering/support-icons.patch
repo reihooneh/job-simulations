@@ -6,8 +6,6 @@ Subject: [PATCH] Support icons
 - Add optional Icon field to the Goal model
 - Cover the GetForUser route in GoalControllerTests
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_019AXTMoAhWma1gvoApmDd6D
 ---
  CommBank-Server/Models/Goal.cs        |  2 ++
  CommBank.Tests/GoalControllerTests.cs | 30 ++++++++++++++++++++++++---
@@ -89,8 +87,6 @@ Subject: [PATCH] Support icons
 - Add emoji picker, Add icon button and goal icon to GoalManager
 - Save picked icons to Redux and the API
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_019AXTMoAhWma1gvoApmDd6D
 ---
  src/api/types.ts                            |  1 +
  src/ui/features/goalmanager/GoalManager.tsx | 67 ++++++++++++++++++++-
